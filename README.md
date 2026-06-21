@@ -18,4 +18,3 @@ A simple and useful QR Code Generator built using HTML, CSS and JavaScript.
 
 Maseera Kowsar
 
-Built for Digital Heroes.
